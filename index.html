@@ -229,6 +229,8 @@ footer {
   .hero .inner { animation: rise 1s cubic-bezier(.2,.7,.2,1) both; }
   @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 }
+.sitelinks { display:flex; flex-wrap:wrap; gap:12px 18px; font-size:14px; }
+.sitelinks a { color: var(--accent); }
 </style>
 
 <div class="wrap">
@@ -493,6 +495,9 @@ footer {
   <footer>
     <span>© Yuri Duche Fotógrafo</span>
     <span>Danza · Deporte · Books · Dron</span>
+    <nav class="sitelinks" aria-label="Más información">
+      <a href="/bodas.html">Bodas</a><a href="/15-anos.html">15 años</a><a href="/deportes.html">Deportes</a><a href="/danza.html">Danza</a><a href="/teatro.html">Obras de teatro</a><a href="/books.html">Books</a><a href="/preguntas-frecuentes.html">Preguntas frecuentes</a>
+    </nav>
   </footer>
 </div>
 
